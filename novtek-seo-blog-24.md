@@ -56,3 +56,4 @@ Deploy a **stateful LangGraph AI agent** paired with **Hybrid RAG** over your ve
 ## Ready to Automate & Rank Across the Gulf?
 
 Visit **[https://novtek.co.uk/](https://novtek.co.uk/)** or message **[@mabdullahkh on Fiverr](https://www.fiverr.com/mabdullahkh)** today to launch your AI agents, MCP integrations, SaaS platform, or high-speed WordPress site with 5.0★ verified quality.
+
